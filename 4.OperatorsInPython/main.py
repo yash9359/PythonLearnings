@@ -15,4 +15,4 @@ print("Exponential:",a**b)
 
 print("And operator",5>3 and 4<3)
 print("Or operator",5>3 or 4<3)
-print("Not operator",not 5>3)
+print("Not operator ",not 5>3)
