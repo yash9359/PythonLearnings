@@ -33,3 +33,4 @@ Alok_friends = ["Degi","xyz","1234"]
 my_lst.extend(Alok_friends)
 
 print(my_lst)
+print(my_lst)
