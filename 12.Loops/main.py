@@ -1,25 +1,25 @@
-# l = [1,2,4]
+l = [1,2,4]
 
-# for i in l:
-#     print(i)
+for i in l:
+    print(i)
 
-# s = "YASH"
+s = "YASH"
 
-# for ch in s:
-#     print(ch)
+for ch in s:
+    print(ch)
 
-# st = {
-#     "name": "Yash",
-#     "age":20
-# }
-# for key in st:
-#     print(key)
-# for value in st.values():
-#     print(value)
-# for key in st.keys():
-#         print(key)
-# for key,value in st.items():
-#      print(key,value)
+st = {
+    "name": "Yash",
+    "age":20
+}
+for key in st:
+    print(key)
+for value in st.values():
+    print(value)
+for key in st.keys():
+        print(key)
+for key,value in st.items():
+     print(key,value)
 
 for i in range(2,10,2):
     print(i)
