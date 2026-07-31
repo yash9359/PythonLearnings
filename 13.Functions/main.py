@@ -13,8 +13,9 @@ def my_fn(a=10,b=20):
         print("Invalid input,please enter 2 Valid Numbers.")
     
 my_fn(2,3)
-my_fn()
+
 my_fn(5,"yash")
+my_fn()
 
 def addition(*num):
     res = sum(num)
